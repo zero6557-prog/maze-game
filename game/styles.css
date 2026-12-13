@@ -1,0 +1,19 @@
+/* Lumen Labyrinth page shell: one 1280x720 canvas, centred, nothing loaded. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #05080f; height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif; overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto; display: block;
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(232, 197, 116, 0.22);
+  background: #08111d; cursor: pointer;
+}
+#fallback {
+  position: absolute; left: 0; right: 0; bottom: 8px; margin: 0;
+  text-align: center; color: #93a7bd; font-size: 14px; line-height: 1.4;
+  pointer-events: none; opacity: 0;
+}
